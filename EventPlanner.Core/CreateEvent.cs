@@ -9,5 +9,8 @@ public class CreateEventValidator : AbstractValidator<CreateEventDto>
 {
     public CreateEventValidator(TimeProvider time)
     {
+        RuleFor(x => x.StartDate)
+            .Must(d => d > time.GetUtcNow())
+            .WithMessage("Дата начала не может быть в прошлом");
     }
 }
