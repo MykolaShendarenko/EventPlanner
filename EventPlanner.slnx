@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="EventPlanner.Api/EventPlanner.Api.csproj" />
+  <Project Path="EventPlanner.Core/EventPlanner.Core.csproj" />
+  <Project Path="EventPlanner.Infrastructure/EventPlanner.Infrastructure.csproj" />
+  <Project Path="EventPlanner.Tests/EventPlanner.Tests.csproj" />
+</Solution>
